@@ -18,7 +18,7 @@ Quality is a shared responsibility and is achieved through a combination of skil
 
 ### **Rationale**
 
-Shared ownership and a holistic approach to quality encourage collaboration, earlier risk identification and faster feedback. Quality depends on both technology and human capabilities such as critical thinking , curiosity, systems thinking and risk assessment. Teams should consider not only whether a service works, but how well it performs, including aspects such as accessibility, security, resilience, testability and maintainability.
+Shared ownership and a holistic approach to quality encourage collaboration, earlier risk identification and faster feedback. Quality depends on both technology and human capabilities such as critical thinking, curiosity, systems thinking and risk assessment. Teams should consider not only whether a service works, but how well it performs, including aspects such as accessibility, security, resilience, testability and maintainability.
 
 ## **3. You define quality by user needs and outcomes.**
 
